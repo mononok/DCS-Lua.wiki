@@ -1,0 +1,6 @@
+|_.環境:|\2.Mission Scripting|
+|_.関数:|getCoalition|追加されたVers: 1.2.0|
+|_.メンバーとなるクラス:|\2.[[Object|Class::Object]], [[Group|Class::Group]], [[Coalition Object|Class::Coalition Object]]|
+|_.構文:|\2.enum coalition.side [[Object|Class::Object]].getCoalition( Class self )|
+|_.説明:|\2.Returns an enumerator that defines the coalition that an object currently belongs to.
+Function also works with [[Unit|Class::Unit]], [[Static Object|Class::Static Object]], [[Airbase|Class::Airbase]], [[Weapon|Class::Weapon]] |
