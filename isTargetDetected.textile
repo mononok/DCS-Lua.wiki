@@ -1,9 +1,8 @@
-h2. [[isTargetDetected|https://wiki.hoggitworld.com/view/DCS_func_isTargetDetected]] Vers: 1.2.4
-
-multiple [[Controller]].isTargetDetected( Class self, Object Target, enum detectionType1, enum detectionType2, enum detectionType3 ... )
-
-<pre><code>
- boolean detected, -- Targetが探知されているかどうか？をブール型で返す。
+|_.環境:|\2.Mission Scripting|
+|_.関数:|isTargetDetected|追加されたVers: 1.2.4|
+|_.元クラス:|\2.Controller|
+|_.構文:|\2.multiple [[Controller]].isTargetDetected( Class self, Object Target, enum detectionType1, enum detectionType2, enum detectionType3 ... )|
+|_.説明:|\2.<pre><code> boolean detected, -- Targetが探知されているかどうか？をブール型で返す。
  boolean visible, --- Targetに視線が通っているかどうか？をブール型で返す。
  ModelTime lastTime, - Targetが探知された前回のModelTimeを返す。
  boolean type, ------ Targetの種別がわかっているかどうか？をブール型で返す。
@@ -11,12 +10,10 @@ multiple [[Controller]].isTargetDetected( Class self, Object Target, enum detect
  Vec3 lastPos, ------ 最後に確認できたTargetの位置を返す。
  Vec3 lastVel, ------ 最後に確認できたTargetのベロシティベクターを返す。
 </code></pre>
-
 この関数は、全ユニットタイプのユニットレベルにて使用可能。
+GroupControllerに、この関数を使用した場合は、地上部隊、船舶グループのみ結果を期待できます。|
 
-GroupControllerに、この関数を使用した場合は、地上部隊、船舶グループのみ結果を期待できます。
-
-|_.Controller.Detection||
+|_\2.Controller.Detection|
 |VISUAL|1|
 |OPTIC|2|
 |RADAR|4|
