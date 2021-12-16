@@ -4,7 +4,7 @@
 |_.構文:|\2.enum coalition.side [[Object|Class::Object]].getCoalition( Class self )|
 |_.説明:|\2.Returns an enumerator that defines the coalition that an object currently belongs to.
 Function also works with [[Unit|Class::Unit]], [[Static Object|Class::Static Object]], [[Airbase|Class::Airbase]], [[Weapon|Class::Weapon]]
-
+enum coalition.sideは
 <pre><code>0 = neutral
 1 = red
 2 = blue
