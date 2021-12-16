@@ -1,4 +1,4 @@
-h2. isTargetDetected
+h2. isTargetDetected Vers: 1.2.4
 
 multiple [[Controller]].isTargetDetected( Class self, Object Target, enum detectionType1, enum detectionType2, enum detectionType3 ... )
 
@@ -23,6 +23,3 @@ GroupControllerに、この関数を使用した場合は、地上部隊、船�
 |IRST|8|
 |RWR|16|
 |DLINK|32|
-
----
-Vers: 1.2.4
