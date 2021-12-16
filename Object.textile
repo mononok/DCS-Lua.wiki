@@ -1,0 +1,30 @@
+|_.クラス名:|Object|>.Vers: 1.2.0 より追加|
+|Extends:|\2.[[Unit]], [[Weapon]], [[Static Object]], [[Scenery Object]], [[Airbase]]|
+|Inherits:|\2.なし|
+|説明|\2.本体、固有名詞、カテゴリー、タイプを持つオブジェクトを表す。非最終クラス。|
+|取得経路|\2.-|
+
+h3. メンバー
+
+|_.メンバー関数|
+|[[isExist]]|
+|[[destroy]]|
+|[[getCategory]]|
+|[[getTypeName]]|
+|[[getDesc]]|
+|[[hasAttribute]]|
+|[[getName]]|
+|[[getPoint]]|
+|[[getPosition]]|
+|[[getVelocity]]|
+|[[inAir]]|
+
+h3. enum
+
+|_\2.Object.Category|
+|UNIT|1|
+|WEAPON|2|
+|STATIC|3|
+|BASE|4|
+|SCENERY|5|
+|Cargo|6|
