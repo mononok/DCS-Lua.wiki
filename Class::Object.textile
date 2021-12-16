@@ -1,3 +1,5 @@
+h1. [[Object|https://wiki.hoggitworld.com/view/DCS_Class_Object]]
+
 |_.クラス名:|Object|>.Vers: 1.2.0 より追加|
 |Extends:|\2.[[Unit]], [[Weapon]], [[Static Object]], [[Scenery Object]], [[Airbase]]|
 |Inherits:|\2.なし|
