@@ -1,0 +1,13 @@
+|_.環境:|\2.Mission Scripting|
+|_.関数:|getDetectedTargets|追加されたVers: 1.2.4|
+|_.元クラス:|\2.Controller|
+|_.構文:|\2.table [[Controller]].isTargetDetected( Class self, enum detectionType1, enum detectionType2, enum detectionType3 ... )|
+|_.説明:|\2.探知されたTargetの一覧テーブルを返す。<pre><code>
+ Detected target = {
+  object = Object, -- the target
+  visible = boolean, -- the target is visible
+  type = boolean, -- the target type is known
+  distance = boolean -- distance to the target is known
+ }</code></pre>
+この関数は、全ユニットタイプのユニットレベルにて使用可能。
+Unit Controllerのみに、この関数を使用できます。|
