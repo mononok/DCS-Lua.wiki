@@ -2,3 +2,4 @@ h2. 関数一覧
 
 |_.英名|_.概要|
 |[[isTargetDetected]]|Controllerに関連付けられたユニットまたはグループによってターゲットが検出された場合、複数の値を定義するエントリを返します。|
+|[[getDetectedTargets]]||
