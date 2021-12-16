@@ -1,4 +1,4 @@
-h2. Controller クラス
+h2. Controller クラス [[https://wiki.hoggitworld.com/view/DCS_Class_Controller]]
 
 Extends: なし
 Inherit: なし
