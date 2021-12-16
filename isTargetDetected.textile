@@ -13,6 +13,8 @@
 この関数は、全ユニットタイプのユニットレベルにて使用可能。
 GroupControllerに、この関数を使用した場合は、地上部隊、船舶グループのみ結果を期待できます。|
 
+h3. enum
+
 |_\2.Controller.Detection|
 |VISUAL|1|
 |OPTIC|2|
