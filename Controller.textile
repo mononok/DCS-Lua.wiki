@@ -21,3 +21,13 @@ h3. メンバー
 |[[knowTarget]]|
 |[[isTargetDetected]]|
 |[[getDetectedTargets]]|
+
+h3. enum
+
+|_.Controller.Detection||
+|VISUAL|1|
+|OPTIC|2|
+|RADAR|4|
+|IRST|8|
+|RWR|16|
+|DLINK|32|
