@@ -1,0 +1,28 @@
+h2. isTargetDetected
+
+multiple [[Controller]].isTargetDetected( Class self, Object Target, enum detectionType1, enum detectionType2, enum detectionType3 ... )
+
+<pre><code>
+ boolean detected, -- Targetが探知されているかどうか？をブール型で返す。
+ boolean visible, --- Targetに視線が通っているかどうか？をブール型で返す。
+ ModelTime lastTime, - Targetが探知された前回のModelTimeを返す。
+ boolean type, ------ Targetの種別がわかっているかどうか？をブール型で返す。
+ boolean distance, -- Targetまでの距離がわかっているかどうか？をブール型で返す。
+ Vec3 lastPos, ------ 最後に確認できたTargetの位置を返す。
+ Vec3 lastVel, ------ 最後に確認できたTargetのベロシティベクターを返す。
+</code></pre>
+
+この関数は、全ユニットタイプのユニットレベルにて使用可能。
+
+GroupControllerに、この関数を使用した場合は、地上部隊、船舶グループのみ結果を期待できます。
+
+|_.Controller.Detection||
+|VISUAL|1|
+|OPTIC|2|
+|RADAR|4|
+|IRST|8|
+|RWR|16|
+|DLINK|32|
+
+---
+Vers: 1.2.4
