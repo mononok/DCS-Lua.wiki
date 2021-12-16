@@ -1,7 +1,7 @@
 |_.環境:|\2.Mission Scripting|
 |_.関数:|isTargetDetected|追加されたVers: 1.2.4|
 |_.元クラス:|\2.Controller|
-|_.構文:|\2.multiple [[Controller]].isTargetDetected( Class self, Object Target, enum detectionType1, enum detectionType2, enum detectionType3 ... )|
+|_.構文:|\2.multiple [[Controller|Class::Controller]].isTargetDetected( Class self, Object Target, enum detectionType1, enum detectionType2, enum detectionType3 ... )|
 |_.説明:|\2.<pre><code> boolean detected, -- Targetが探知されているかどうか？をブール型で返す。
  boolean visible, --- Targetに視線が通っているかどうか？をブール型で返す。
  ModelTime lastTime, - Targetが探知された前回のModelTimeを返す。
