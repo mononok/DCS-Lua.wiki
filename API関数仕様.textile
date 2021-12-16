@@ -1,5 +1,12 @@
 h2. 関数一覧
 
+h3. [[Controller|Class::Controller]]
+
 |_.英名|_.概要|
 |[[isTargetDetected]]|Controllerに関連付けられたユニットまたはグループによってターゲットが検出された場合、複数の値を定義するエントリを返します。|
 |[[getDetectedTargets]]||
+
+h3. [[Object|Class::Object]]
+
+|_.英名|_.概要|
+|[[getCoalition]]||
