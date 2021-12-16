@@ -1,4 +1,4 @@
-h2. isTargetDetected Vers: 1.2.4
+h2. [[isTargetDetected|https://wiki.hoggitworld.com/view/DCS_func_isTargetDetected]] Vers: 1.2.4
 
 multiple [[Controller]].isTargetDetected( Class self, Object Target, enum detectionType1, enum detectionType2, enum detectionType3 ... )
 
