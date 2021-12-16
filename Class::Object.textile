@@ -1,4 +1,4 @@
-|_.クラス名:|Object|>.Vers: 1.2.0 より追加|
+|_.クラス名:|[[Object|https://wiki.hoggitworld.com/view/DCS_Class_Object]]|>.Vers: 1.2.0 より追加|
 |Extends:|\2.[[Unit]], [[Weapon]], [[Static Object]], [[Scenery Object]], [[Airbase]]|
 |Inherits:|\2.なし|
 |説明|\2.本体、固有名詞、カテゴリー、タイプを持つオブジェクトを表す。非最終クラス。|
